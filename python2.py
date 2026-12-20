@@ -16,7 +16,7 @@ p1.greet()
 class Student:
 
     def __init__(self):
-        self.name = "Vishal"
+        self.name = "Mukesh"
         self.age = 21
 
     def display(self):
