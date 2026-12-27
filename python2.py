@@ -154,7 +154,8 @@ r = Rectangle("Rectangle", 5, 10)
 print("Area:", r.area())
 print("Perimeter:", r.perimeter())
 
-#abstract 
+
+#abstract
 
 from abc import ABC, abstractmethod
 class Animal(ABC):
